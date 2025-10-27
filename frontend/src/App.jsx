@@ -15,7 +15,7 @@ import 'bootstrap/dist/js/bootstrap.bundle.min.js';
 import Footer from './context/components/Footer';
 import Navbar from './context/components/Navbar';
 import Appointment from './pages/Appointment';
-import MyAppointments from './pages/Myappointments';
+import MyAppointments from './pages/MyAppointments';
 
 const App = () => {
   return (
